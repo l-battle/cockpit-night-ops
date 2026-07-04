@@ -1,0 +1,29 @@
+{
+  "name": "cockpit-night-ops",
+  "displayName": "Cockpit: Night Ops",
+  "description": "A dark theme styled after a fighter jet cockpit at night — phosphor HUD green, amber caution lights, cyan MFDs, and master-warning red.",
+  "version": "0.0.1",
+  "publisher": "louisbattle",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "cockpit",
+    "hud",
+    "fighter jet",
+    "night"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Cockpit: Night Ops",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cockpit-night-ops-color-theme.json"
+      }
+    ]
+  }
+}
